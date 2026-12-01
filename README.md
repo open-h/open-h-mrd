@@ -33,8 +33,8 @@ TBD
 
 ## Get Help & Connect
 
-- 💬 **Join our Discord**: [https://discord.gg/HFfvu3yjNT]([[tbd](https://discord.gg/HFfvu3yjNT)]) - Connect with other contributors, ask questions, and share your progress
-- 🐛 **Report Issues**: Open an issue in this GitHub repository for bugs or feature requests
+- 💬 **Join our Discord server**: [https://discord.gg/HFfvu3yjNT]([[tbd](https://discord.gg/HFfvu3yjNT)]) - Connect with other contributors, ask questions, and share your progress
+- 🐛 **Report Issues**: Open an [issue](https://github.com/open-h/open-h-mrd/issues) in this GitHub repository for bugs or feature requests
 - 📧 **Direct Support**: Reach out through Discord for immediate assistance
 
 <div align="center">
@@ -45,75 +45,66 @@ TBD
 
 ## 📊 Data Formatting: Overview
 
-TBD
+We accept data in ISMRD format.
 
 ## 📋 Data Requirements
 
-TBD
+The minimum requirement for a dataset submission is raw (single- or multi-coil) k-space data with calibration data and optional enrichment (see below), confirmed to be fully anonymized and approved for release under a permissive license (e.g. OpenMDW 1.1). Though we will consider custom licenses on a case-by-case basis.
+
+Contributors can propose datasets of any sample size and makeup. However, we strongly encourage the submission of datasets that have enough samples to train models (usually hundreds) and that were acquired with sequences that are in broad use. The steering committee will take this into consideration when evaluating proposals.
+
+Each dataset may cover one or more anatomies. Example anatomies and scan types include but are not limited to: 
+
+| Anatomy | Examples of scans |
+| :--- | :---: |
+| Brain | T1, T2, fluid-suppressed, diffusion, perfusion, functional, and susceptibility scans |
+| Head and neck, with eyes and inner ear | T1, T2, diffusion, and contrast-enhanced scans |
+| Spine and spinal cord | T1, T2, fat-suppressed, and diffusion scans |
+| Joints, bones, muscles, and peripheral nerves | Proton-density, T1, T2, fat-suppressed |
+| Heart | Cine sequences for cardiac anatomy and function. Flow, myocardial perfusion, myocardial tissue mapping (T1, T2, T2*), fat water separated imaging, and late gadolinium enhancement. |
+| Blood vessels | Angiography and flow measurements |
+| Breast | T1, T2, diffusion, and dynamic contrast enhancement |
+| Lungs and chest | Structural, ventilation, perfusion, and respiratory motion scans |
+| Liver, pancreas, kidneys, and adrenal glands | T1, T2, diffusion, fat and iron measurements, and dynamic contrast enhancement |
+| Bowel and bile ducts | Enterography, cholangiography, and motion scans |
+| Pelvis, with prostate, uterus, and ovaries | T1, T2, diffusion, and dynamic contrast enhancement |
+| Fetus and placenta | T2, diffusion, and motion scans |
+| Whole body | Structural, fat-water, and diffusion scans |
+
+We welcome proposals from all field strengths and vendors. Fully sampled, and undersamples/accelerated acquisitions are within scope.
+- Fully sampled means that the scanner acquired all k-space locations necessary for the specified field of view and resolution.
+- **For undersampled or accelerated acquisitions, the submission should indicate a known method that could be used for reconstructing images from the data.** For example, clarify whether an undersampled acquisition can be reconstructed with parallel imaging techniques like GRAPPA or SENSE.
+
+Refer to our Dataset README Template for desired dataset README structure.
 
 ## 🔧 Additional Fields
 
-TBD
+**Strongly Encouraged**: All relevant calibration scans for the dataset. Optimal reconstruction often relies on the availability of noise measurements, coil sensitivity maps, and other calibration data. Please describe what calibration data are available for the submission. We also ask that submissions include as much metadata (scan parameters, etc.) as possible while ensuring that the data are completely anonymized.
 
-### Splits
-
-TBD
-
-### Healthcare-Specific Features
-
-TBD
+**Optional Enrichments**: Associated images, demographics, and clinical labels, such as age, gender, disease findings, tissue outlines, accompanying radiology reports (so long as they are anonymized), and clinical measurements, are also in scope. Clinical labels are not easily represented in typical raw data format, but can be delivered as associated metadata.
 
 ## ✅ Best Practices
 
 TBD
 
-### Dataset Dimensions for Diversification
-
-TBD
-
-### Recovery Examples
-
-TBD
-
-#### 📹 Example Video: Recovery Demonstrations
-
-TBD
-
-## 🔄 Collection Examples
-
-TBD
-
-### Processing Data Streams
-
-TBD
-
-### Post-Processing for Time Synchronization
-
-TBD
-
 ## 🔄 Conversion Examples
 
-TBD
-
-### HDF5 to LeRobot Conversion
-
-TBD
-
-### Zarr to LeRobot Conversion
-
-TBD
-
-### DVRK Dataset Conversion
-
-TBD
-
-### ⚡ Performance Optimization
-
-TBD
+For converting to ISMRD, refer to the [ISMRD GitHub Repository](https://github.com/ismrmrd).
 
 ## 📚 Additional Resources
 
-TBD
+- For examples of attaching clinical labels to raw data, refer to the [FastMRI+ GitHub Repo](https://github.com/microsoft/fastmri-plus).
+- For general discussion or questions, join our [Discord server](https://discord.gg/HFfvu3yjNT).
+
+## 🕐 Tentative Timeline
+
+| Milestone | Target Date |
+| :--- | :---: |
+| RFP Release | Dec 3, 2026 |
+| RFP Submissions Close | February 1, 2027 |
+| Sample Data Submissions Close | March 1, 2027 |
+| Dataset Submissions Close | April 15, 2027 |
+| Data, model, and software release | May 8, 2027 |
 
 ## 🤝 Contributing
 
