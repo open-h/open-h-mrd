@@ -45,7 +45,7 @@ TBD
 
 ## 📊 Data Formatting: Overview
 
-We accept data in ISMRD format.
+We accept data in [ISMRMRD/MRD](https://github.com/ismrmrd) format.
 
 ## 📋 Data Requirements
 
@@ -89,7 +89,7 @@ TBD
 
 ## 🔄 Conversion Examples
 
-For converting to ISMRD, refer to the [ISMRD GitHub Repository](https://github.com/ismrmrd).
+For converting to ISMRMRD, refer to the [ISMRMRD GitHub Org](https://github.com/ismrmrd), where you will find SDKs and conversion tools.
 
 ## 📚 Additional Resources
 
