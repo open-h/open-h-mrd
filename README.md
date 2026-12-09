@@ -100,11 +100,11 @@ For converting to ISMRMRD, refer to the [ISMRMRD GitHub Org](https://github.com/
 
 | Milestone | Target Date |
 | :--- | :---: |
-| RFP Release | Dec 3, 2026 |
-| RFP Submissions Close | February 1, 2027 |
-| Sample Data Submissions Close | March 1, 2027 |
-| Dataset Submissions Close | April 15, 2027 |
-| Data, model, and software release | May 8, 2027 |
+| RFP Release | Dec 9, 2026 |
+| RFP Submissions Close | February 19, 2027 |
+| Sample Data Submissions Close | March 19, 2027 |
+| Dataset Submissions Close | April 19, 2027 |
+| Data, model, and software release | May 13, 2027 |
 
 ## 🤝 Contributing
 
