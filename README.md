@@ -4,6 +4,8 @@
 
 [![Website](https://img.shields.io/badge/Open--H-Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.open-h.org/)
 [![Discord](https://img.shields.io/badge/Discord-Join%20our%20community-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HFfvu3yjNT)
+[![RFP](https://img.shields.io/badge/RFP-Review_Here-FBCEB1?style=for-the-badge&logo=files&logoColor=white&labelColor=gray)](https://github.com/open-h/open-h-mrd/blob/main/assets/static/Open-H-MRD-request-for-proposals.pdf)
+[![RFP Submission Form](https://img.shields.io/badge/RFP-Submission_Form-FF4500?style=for-the-badge&logo=googleforms&logoColor=white&labelColor=gray)](https://forms.gle/jMvhK2oV3pQtEcj38)
 
 </div>
 
@@ -29,7 +31,7 @@ We believe that researchers will leverage the Open-H-MRD dataset to train and co
 
 ## 📣 Updates
 
-TBD
+- 🎉 **Dec 11 2026**: The [Open-H-MRD RFP](https://github.com/open-h/open-h-mrd/blob/main/assets/static/Open-H-MRD-request-for-proposals.pdf) and [RFP Submission Form](https://forms.gle/jMvhK2oV3pQtEcj38) are live!
 
 ## Get Help & Connect
 
